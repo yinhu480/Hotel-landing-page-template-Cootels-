@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&display=swap');
+.text_0{
+	font-size: 48px;
+	font-family: 'Open Sans', sans-serif;
+}
+.tr{
+	margin-top: 80px !important;
+}
+.gt{
+	font-size: 36px;
+}
+p{
+	font-size: 20px;
+}
+.home_1{
+	width: 250px;
+	height: 355px; 
+}
+h3{
+	padding-top: 20px;
+}
+.h3{
+	margin-top: 20px !important;
+}
